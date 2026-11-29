@@ -2,7 +2,7 @@
 
 I'm an economist who builds research with code. I work on **sovereign bonds, financial risk and causal inference**, and I publish each project as open data, code and a paper anyone can check.
 
-MA in Economics, Data & Policy, Central European University (Data Science and Finance tracks) · Teaching Assistant at CEU and co-author of CEU's Data Science 1 and 2 courses · Based in Chattogram, Bangladesh
+MA in Economics, Data & Policy, Central European University (Data Science and Finance tracks) · Based in Chattogram, Bangladesh
 
 ---
 
